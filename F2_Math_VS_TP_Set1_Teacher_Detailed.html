@@ -1,0 +1,445 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F2 Mathematics VS TP Set 1 Teacher Detailed</title><style>
+:root{--ink:#17212b;--nav:#17324d;--blue:#2f6f9f;--sky:#eef8ff;--green:#18794e;--gbg:#edf9f2;--gold:#9a6500;--goldbg:#fff7df;--red:#a23b3b;--redbg:#fff0f0;--purple:#6546a3;--pbg:#f5f1ff;--line:#d9e2ea;--paper:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(135deg,#edf3f7,#f8fbfd);font-family:Inter,Segoe UI,Arial,"Microsoft YaHei",sans-serif;color:var(--ink)}
+header{position:sticky;top:0;z-index:20;background:rgba(23,50,77,.96);color:#fff;padding:13px 18px;display:flex;justify-content:space-between;align-items:center;gap:15px;box-shadow:0 4px 16px #0002}
+h1{margin:0;font-size:20px}.sub{font-size:12px;opacity:.78;margin-top:3px}.toolbar{display:flex;gap:7px;flex-wrap:wrap}button{border:0;border-radius:9px;padding:8px 11px;font-weight:800;cursor:pointer}header button{background:#fff;color:var(--nav)}
+.wrap{max-width:1500px;margin:auto;padding:18px}.hero,.card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 9px 25px #17324d12}.hero{padding:18px;margin-bottom:16px}.hero h2{margin:0 0 8px}.hero p{line-height:1.6;color:#526577}
+.layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px}.side{position:sticky;top:82px;align-self:start}.side .card{padding:14px;margin-bottom:12px}.side h3{margin:0 0 10px;font-size:15px}.navbtn{width:100%;background:#edf3f7;color:#20384c;text-align:left;margin:4px 0}
+.section{margin-bottom:28px}.section-title{background:linear-gradient(100deg,#17324d,#2f6f9f);color:#fff;border-radius:14px;padding:13px 16px;margin:0 0 14px;font-size:20px}
+.q{overflow:hidden;margin-bottom:15px}.qhead{padding:12px 14px;background:#f6f9fb;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font-weight:900}.tag{font-size:11px;background:#dfeef8;color:#275b7f;border-radius:999px;padding:5px 8px;white-space:nowrap}
+.qbody{padding:14px}.prompt{font-size:15px;line-height:1.6;margin-bottom:10px}.ans{background:var(--gbg);border:1px solid #bde5cd;border-radius:11px;padding:11px 12px;margin-bottom:10px}.ans b{color:var(--green)}
+.steps{display:grid;gap:8px}.step{border:1px solid var(--line);border-radius:10px;padding:10px 11px;background:#fff;line-height:1.55}.step b{color:var(--nav)}
+.why,.keys,.trick,.mistake,.source-note{padding:10px 11px;border-radius:9px;margin-top:9px;line-height:1.55;font-size:13px}.why{background:var(--sky);border-left:4px solid var(--blue)}.keys{background:var(--pbg);border-left:4px solid var(--purple)}.trick{background:var(--goldbg);border-left:4px solid var(--gold)}.mistake{background:var(--redbg);border-left:4px solid var(--red)}.source-note{background:#f5f7f9;border-left:4px solid #73808c}
+.mono{font-family:"Cambria Math","Times New Roman",serif;font-size:1.06em}.mini{font-size:12px;color:#637384}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.formula{background:#f7fafc;border:1px solid var(--line);border-radius:10px;padding:10px;line-height:1.55}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static}header{position:static}.toolbar{display:none}.grid2{grid-template-columns:1fr}}
+@media print{header,.side{display:none!important}.layout{display:block}.wrap{max-width:none;padding:0}.hero,.card{box-shadow:none}.q{page-break-inside:avoid}}
+</style></head><body>
+<header><div><h1>F2 Mathematics (VS)(TP) — Set 1</h1><div class="sub">教师详细讲解版 · English + 华语 + Bahasa Melayu</div></div>
+<div class="toolbar"><button onclick="toggleAll(true)">展开全部</button><button onclick="toggleAll(false)">收起全部</button><button onclick="print()">打印</button></div></header>
+<main class="wrap"><section class="hero"><h2>Set 1 — Teacher Version</h2>
+<p>本页按照上传的 <b>Set 1 题目</b>与<b>对应答案纸</b>制作。Final Answer 跟答案纸；我另外负责把计算过程、为什么、关键词、口诀和常见错误补完整。人类终于不用在五页答案和二十六页题目之间来回翻到怀疑人生。</p>
+<div class="mini">Part A: 20 questions · Part B: 5 questions · Part C: 6 question groups</div></section>
+<div class="layout"><aside class="side"><div class="card"><h3>快速导航</h3>
+<button class='navbtn' onclick="go('partA')">Part A — 20 MCQ</button>
+<button class='navbtn' onclick="go('partB')">Part B — Structured</button>
+<button class='navbtn' onclick="go('partC')">Part C — Subjective</button>
+</div><div class="card"><h3>核心公式</h3>
+<div class="formula"><b>Polygon:</b><br>Sum interior = (n−2)×180°<br>Exterior sum = 360°</div>
+<div class="formula"><b>Circle:</b><br>C=πd=2πr<br>Arc=(θ/360)×2πr</div>
+<div class="formula"><b>Coordinate:</b><br>Midpoint=((x₁+x₂)/2,(y₁+y₂)/2)<br>m=Δy/Δx</div>
+<div class="formula"><b>Speed:</b><br>Speed=Distance/Time<br>a=(v−u)/t</div>
+<div class="formula"><b>Statistics:</b><br>Mean=Σx/n<br>Mode=highest frequency</div>
+</div></aside>
+<section>
+<div class="section" id="partA"><h2 class="section-title">Part A — Multiple Choice</h2>
+    <article class="card q" id="A1">
+      <div class="qhead"><span>Part A · Q1</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Expand <span class='mono'>−4(−x + 5)</span>.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>B. 4x − 20</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Distribute −4 to both terms: <span class='mono'>(−4)(−x) + (−4)(5)</span>.</div><div class="step"><b>Step 2</b><br><span class='mono'>4x − 20</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>括号外的 −4 必须乘括号内每一项。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>expand（展开 / kembangkan） · distributive law（分配律）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>外乘内，<b>每一项都要乘</b>。</div>
+        <div class="mistake"><b>Common Mistake 常见错误：</b><br>最常见是只乘第一项，或负负得正忘记。</div>
+        
+      </div>
+    </article>
+    <article class="card q" id="A2">
+      <div class="qhead"><span>Part A · Q2</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Given <span class='mono'>y = 2x + 9</span>, make x the subject.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A. I = (y − 9)/2</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Move +9 to the left: <span class='mono'>y − 9 = 2x</span>.</div><div class="step"><b>Step 2</b><br>Divide both sides by 2: <span class='mono'>x = (y − 9)/2</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>换主项就是一步步把 x 单独留下。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>subject of formula（公式主项 / perkara rumus）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>移项变号，最后除系数。</div>
+        <div class="mistake"><b>Common Mistake 常见错误：</b><br>不能把 9 直接移进分母。</div>
+        
+      </div>
+    </article>
+    <article class="card q" id="A3">
+      <div class="qhead"><span>Part A · Q3</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Formula for the sum of interior angles of an n-sided polygon.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>D. (n − 2) × 180°</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>An n-sided polygon can be split into <span class='mono'>n−2</span> triangles.</div><div class="step"><b>Step 2</b><br>Each triangle has 180°, so total = <span class='mono'>(n−2)×180°</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>这个公式来自把多边形从一个顶点分成三角形。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>interior angles（内角 / sudut pedalaman） · polygon（多边形 / poligon）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>总内角 = <b>(边数−2)×180°</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A4">
+      <div class="qhead"><span>Part A · Q4</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Find x in the polygon shown in the uploaded Set 1 question.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>C. 83°</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>At the concave vertex, the marked 158° is outside the polygon, so the interior reflex angle is <span class='mono'>360°−158°=202°</span>.</div><div class="step"><b>Step 2</b><br>The shape has 5 sides, so interior-angle sum = <span class='mono'>(5−2)×180°=540°</span>.</div><div class="step"><b>Step 3</b><br><span class='mono'>x = 540°−(75°+202°+50°+130°)=83°</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>凹多边形的内角可能大于180°，不能把图上158°直接当内角。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>concave polygon（凹多边形） · reflex angle（优角）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>凹点先看：<b>内角 = 360° − 外侧小角</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A5">
+      <div class="qhead"><span>Part A · Q5</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Circle circumference = 50 cm, use π = 3.142. Find diameter.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A. 15.91 cm</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Use <span class='mono'>C = πd</span>.</div><div class="step"><b>Step 2</b><br><span class='mono'>d = 50 ÷ 3.142 ≈ 15.91 cm</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>周长公式若直接求直径，用 C=πd 最省步骤。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>circumference（圆周长 / lilitan） · diameter（直径 / diameter）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>求直径：<b>d = C ÷ π</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A6">
+      <div class="qhead"><span>Part A · Q6</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Arc PQ = 35 cm, central angle = 125°. Find radius.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>D. 16 cm</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Use arc-length formula <span class='mono'>L = (θ/360°)·2πr</span>.</div><div class="step"><b>Step 2</b><br>Substitute <span class='mono'>35 = (125/360)·2πr</span>.</div><div class="step"><b>Step 3</b><br>Solve for r; the value is approximately <b>16 cm</b>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>弧长只占整个圆周的一部分，所以用角度比例 θ/360。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>arc length（弧长 / panjang lengkok） · radius（半径 / jejari）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>弧长 = <b>角度份数 × 圆周</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A7">
+      <div class="qhead"><span>Part A · Q7</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Sequence: 88, 44, 22, 11, 5.5, 2.75, … Find the 8th term.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>C. 0.6875</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Pattern is divide by 2 each time.</div><div class="step"><b>Step 2</b><br>7th term = <span class='mono'>2.75 ÷ 2 = 1.375</span>.</div><div class="step"><b>Step 3</b><br>8th term = <span class='mono'>1.375 ÷ 2 = 0.6875</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>每一项都是前一项的一半。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>sequence（数列 / jujukan） · term（项 / sebutan）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>看到连续减半：<b>÷2</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A8">
+      <div class="qhead"><span>Part A · Q8</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Convert 18 m/min to cm/s.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A. 30 cm/s</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>18 m = 1800 cm.</div><div class="step"><b>Step 2</b><br>1 min = 60 s.</div><div class="step"><b>Step 3</b><br><span class='mono'>1800 ÷ 60 = 30 cm/s</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>距离和时间都要换到题目指定单位。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>unit conversion（单位换算） · speed（速度 / laju）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>m→cm ×100；min→s ×60。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A9">
+      <div class="qhead"><span>Part A · Q9</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">A(0,4), B(s,−4), AB = 10. Find possible s.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>C. 6 or −6</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Distance formula: <span class='mono'>√[(s−0)²+(−4−4)²]=10</span>.</div><div class="step"><b>Step 2</b><br><span class='mono'>s²+64=100</span>.</div><div class="step"><b>Step 3</b><br><span class='mono'>s²=36 → s=±6</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>平方后会有两个可能的 x 方向，所以 s 有正负两个答案。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>distance formula（距离公式） · possible values（可能值）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>平方等于36：<b>±6</b> 都要写。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A10">
+      <div class="qhead"><span>Part A · Q10</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Midpoint joining (1,5) and (9,3).</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>B. (5,4)</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>x-coordinate: <span class='mono'>(1+9)/2 = 5</span>.</div><div class="step"><b>Step 2</b><br>y-coordinate: <span class='mono'>(5+3)/2 = 4</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>中点就是两个坐标分别取平均。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>midpoint（中点 / titik tengah）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>中点 = <b>(x平均, y平均)</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A11">
+      <div class="qhead"><span>Part A · Q11</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Convert 110 km/h to m/s.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>D. 30.56 m/s</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Use <span class='mono'>km/h ÷ 3.6 = m/s</span>.</div><div class="step"><b>Step 2</b><br><span class='mono'>110 ÷ 3.6 = 30.555… ≈ 30.56 m/s</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>因为 1 km =1000m，1h=3600s，所以整体相当于 ÷3.6。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>km/h · m/s · conversion（换算）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>km/h → m/s：<b>÷3.6</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A12">
+      <div class="qhead"><span>Part A · Q12</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Gradient through A(y,4), B(2,10) is −6. Find y.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A. 3</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Gradient <span class='mono'>m=(10−4)/(2−y)</span>.</div><div class="step"><b>Step 2</b><br><span class='mono'>6/(2−y)=−6</span>.</div><div class="step"><b>Step 3</b><br><span class='mono'>2−y=−1 → y=3</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>坐标名称虽然把 y 放在第一个位置，但 A(y,4) 的第一项仍是 x-coordinate。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>gradient（斜率 / kecerunan） · coordinates（坐标）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>斜率 = <b>Δy/Δx</b>，减法顺序要一致。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A13">
+      <div class="qhead"><span>Part A · Q13</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Order of rotational symmetry of the cross-shaped figure.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>B. 4</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>A full turn is 360°.</div><div class="step"><b>Step 2</b><br>The shape matches itself every 90°: 90°, 180°, 270°, 360°.</div><div class="step"><b>Step 3</b><br>Hence order = <span class='mono'>360°÷90°=4</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>旋转对称阶数就是一整圈里与原图完全重合的次数。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>rotational symmetry（旋转对称 / simetri putaran）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>每90°重合一次 → <b>4阶</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A14">
+      <div class="qhead"><span>Part A · Q14</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Which graph represents <span class='mono'>y=x²+6x−5</span>?</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>C. III</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Coefficient of x² is positive → parabola opens upward.</div><div class="step"><b>Step 2</b><br>At x=0, <span class='mono'>y=−5</span>, so y-intercept is −5.</div><div class="step"><b>Step 3</b><br>Axis of symmetry <span class='mono'>x=−b/(2a)=−6/2=−3</span>, so the vertex is left of the y-axis.</div><div class="step"><b>Step 4</b><br>Graph III fits all three clues.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>选二次函数图像不要硬画，先看开口、y截距、对称轴。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>parabola（抛物线） · y-intercept（y截距） · axis of symmetry（对称轴）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>三看：<b>开口、截距、顶点左右</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A15">
+      <div class="qhead"><span>Part A · Q15</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Mean age of 55 teachers =45. A 58-year-old retires. Find new mean.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>D. 44.8 years</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Original total age = <span class='mono'>55×45=2475</span>.</div><div class="step"><b>Step 2</b><br>New total = <span class='mono'>2475−58=2417</span>.</div><div class="step"><b>Step 3</b><br>Remaining teachers =54.</div><div class="step"><b>Step 4</b><br>New mean = <span class='mono'>2417÷54≈44.76≈44.8</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>平均数题先把平均数还原成总数，再增减数据。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>mean（平均数 / min） · total（总和）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>平均数 × 人数 = <b>总数</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A16">
+      <div class="qhead"><span>Part A · Q16</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Data: 1.79,1.61,1.96,2.09,1.84,1.75,2.11,2.25. Find median.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A. 1.90</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Arrange ascending: 1.61,1.75,1.79,1.84,1.96,2.09,2.11,2.25.</div><div class="step"><b>Step 2</b><br>There are 8 values, so median = average of 4th and 5th.</div><div class="step"><b>Step 3</b><br><span class='mono'>(1.84+1.96)/2 = 1.90</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>偶数个数据的中位数是中间两个数的平均。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>median（中位数 / median）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>先排序；偶数个 → <b>中间两项平均</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A17">
+      <div class="qhead"><span>Part A · Q17</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">10 red marbles, 15 yellow. Probability of yellow.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A. I = 3/5</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Total marbles = <span class='mono'>10+15=25</span>.</div><div class="step"><b>Step 2</b><br>Probability = favourable/total = <span class='mono'>15/25=3/5</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>概率是目标结果数除以所有等可能结果数。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>probability（概率 / kebarangkalian） · favourable outcomes（有利结果）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>概率 = <b>想要的 ÷ 全部</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A18">
+      <div class="qhead"><span>Part A · Q18</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">From P={11,…,30}, probability a chosen number is NOT a multiple of 6.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>D. IV = 4/5</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>There are <span class='mono'>30−11+1=20</span> numbers.</div><div class="step"><b>Step 2</b><br>Multiples of 6: 12,18,24,30 → 4 numbers.</div><div class="step"><b>Step 3</b><br>Not multiples = <span class='mono'>20−4=16</span>.</div><div class="step"><b>Step 4</b><br>Probability = <span class='mono'>16/20=4/5</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>NOT 事件可用总数减去不符合的数量。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>not a multiple（不是倍数） · sample space（样本空间）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>先数总数，再排除。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A19">
+      <div class="qhead"><span>Part A · Q19</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Factorise completely <span class='mono'>9p²−36</span>.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>D. IV = (3p−6)(3p+6)</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Recognise difference of squares: <span class='mono'>(3p)²−6²</span>.</div><div class="step"><b>Step 2</b><br>Use <span class='mono'>a²−b²=(a−b)(a+b)</span>.</div><div class="step"><b>Step 3</b><br>Result <span class='mono'>(3p−6)(3p+6)</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>完全因式分解要把平方差继续拆完。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>difference of squares（平方差） · factorise completely（完全因式分解）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>平方差：<b>一减一加</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="A20">
+      <div class="qhead"><span>Part A · Q20</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Which point lies on <span class='mono'>3x−(1/5)y=18</span>?</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>B. (5,−15)</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Substitute (5,−15): <span class='mono'>3(5)−(1/5)(−15)</span>.</div><div class="step"><b>Step 2</b><br><span class='mono'>15+3=18</span>, so the point satisfies the equation.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>点在直线上，就代表把坐标代入方程后等式成立。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>lies on line（在线上） · substitute（代入）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>检验点：<b>代入，看左右是否相等</b>。</div>
+        
+        
+      </div>
+    </article></div>
+<div class="section" id="partB"><h2 class="section-title">Part B — Structured Questions</h2>
+    <article class="card q" id="B1">
+      <div class="qhead"><span>Part B · Question 1</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Describe four number patterns.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>1 ×2 &nbsp; 2 ×(−1) &nbsp; 3 +25 &nbsp; 4 ÷4</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>3,6,12,24,48 → each term ×2.</div><div class="step"><b>Step 2</b><br>6,−6,6,−6 → each term ×(−1).</div><div class="step"><b>Step 3</b><br>x+25,x+50,x+75,… → add 25 each time.</div><div class="step"><b>Step 4</b><br>1/4,1/16,1/64,… → divide by 4 each time.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>Pattern 题要说明从前一项怎样得到下一项。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>pattern（规律 / pola） · previous term（前一项）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>看相邻两项：先试加减，再试乘除。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="B2">
+      <div class="qhead"><span>Part B · Question 2</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Choose the correct worked solution I or II for each algebraic expression.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>1: I &nbsp; 2: II &nbsp; 3: I &nbsp; 4: I</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Q1: expand carefully, combine like terms, then factor; answer sheet selects I.</div><div class="step"><b>Step 2</b><br>Q2: answer sheet selects II.</div><div class="step"><b>Step 3</b><br>Q3: <span class='mono'>4e(3f+2e)−3(6ef−2e²)=14e²−6ef=2e(7e−3f)</span>, so I.</div><div class="step"><b>Step 4</b><br>Q4: <span class='mono'>4xy(4y−2x)²=16xy(2y−x)²</span>, matching I.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>这类题考的不只是最后答案，还要检查每一行变形是否等价。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>expand（展开） · like terms（同类项） · factorise（因式分解）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>逐行查：<b>展开 → 合并 → 提公因式</b>。</div>
+        <div class="mistake"><b>Common Mistake 常见错误：</b><br>不能因为最后一行“看起来像因式分解”就默认正确。</div>
+        <div class="source-note"><b>Source note：</b><br>Q2 的答案按上传答案纸选 II；题面图中的符号排版较密，教师讲解以答案纸选择为准。</div>
+      </div>
+    </article>
+    <article class="card q" id="B3">
+      <div class="qhead"><span>Part B · Question 3</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Mark whether the stated subject of formula is correct.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>√, ×, √, ×</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>(1) m=p+q → m is already isolated → √.</div><div class="step"><b>Step 2</b><br>(2) 5y=x+y → y appears on both sides, so y is not yet the subject → ×.</div><div class="step"><b>Step 3</b><br>(3) x=5y+10 → x is isolated → √.</div><div class="step"><b>Step 4</b><br>(4) x=5x−10 → x appears on both sides, so it is not yet isolated → ×.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>公式主项必须只在一边单独出现，而且不能同时还出现在另一边。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>subject of formula（公式主项） · isolated variable（单独变量）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>主项标准：<b>单独站一边</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="B4">
+      <div class="qhead"><span>Part B · Question 4</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Name labelled parts of the circle.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>AOB: Diameter · OC: Radius · OCB: Sector · DE: Chord</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>AB passes through centre O and joins two points on circle → diameter.</div><div class="step"><b>Step 2</b><br>OC joins centre to circumference → radius.</div><div class="step"><b>Step 3</b><br>Region OCB bounded by two radii and arc → sector.</div><div class="step"><b>Step 4</b><br>DE joins two points on circumference without needing to pass through centre → chord.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>圆的名称题看端点和是否经过圆心。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>diameter（直径） · radius（半径） · sector（扇形） · chord（弦）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>过圆心的弦 = 直径；圆心到圆周 = 半径。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="B5">
+      <div class="qhead"><span>Part B · Question 5</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Sequence + 3D nets.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>Missing-number sequence: −12, (−5), 2, 9, 16; pattern +7. Net (i): Cone; net (ii): Pyramid.</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>−12→−5→2→9→16 increases by 7 each time.</div><div class="step"><b>Step 2</b><br>A sector plus a circle forms a cone net.</div><div class="step"><b>Step 3</b><br>Four triangular faces arranged together form a pyramid net.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>数列与展开图分别考规律识别和立体空间想象。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>net（展开图 / bentangan） · cone（圆锥 / kon） · pyramid（棱锥 / piramid）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>扇形+圆 → 锥；三角面围合 → 金字塔。</div>
+        
+        
+      </div>
+    </article></div>
+<div class="section" id="partC"><h2 class="section-title">Part C — Subjective Questions</h2>
+    <article class="card q" id="C1">
+      <div class="qhead"><span>Part C · Question 1</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Cylinder net, algebra, fraction, square pattern.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>Net: rectangle + 2 circles</b><br><b>3x³−3xy² = 3x(x−y)(x+y)</b><br><b>(1/2x)−(5/8xy) = (4y−5)/(8xy)</b><br><b>Shape IV=16, V=25, 8th shape=64 squares</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Closed cylinder net consists of one rectangle and two equal circles.</div><div class="step"><b>Step 2</b><br>Factor <span class='mono'>3x³−3xy²=3x(x²−y²)=3x(x−y)(x+y)</span>.</div><div class="step"><b>Step 3</b><br>Common denominator for <span class='mono'>1/(2x)</span> and <span class='mono'>5/(8xy)</span> is <span class='mono'>8xy</span>: first fraction becomes <span class='mono'>4y/(8xy)</span>.</div><div class="step"><b>Step 4</b><br>Square pattern is <span class='mono'>n²</span>: 1,4,9,16,25,…; 8th = 64.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>这题把立体展开、因式分解、代数分式和数列放在一起，步骤要分块处理。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>cylinder net · difference of squares · common denominator · square numbers</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>看到 1,4,9,16,25 → <b>平方数 n²</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="C2">
+      <div class="qhead"><span>Part C · Question 2</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Polygons and angle calculations.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>A: Octagon · B: Pentagon · C: Decagon</b><br><b>x+y+z=243°</b><br><b>p=35.5°</b><br><b>x=95°</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>A: <span class='mono'>(n−2)180=1080 → n=8</span>.</div><div class="step"><b>Step 2</b><br>B: exterior angle 72° → <span class='mono'>n=360/72=5</span>.</div><div class="step"><b>Step 3</b><br>C: <span class='mono'>[(n−2)180]/n=144 → n=10</span>.</div><div class="step"><b>Step 4</b><br>Regular pentagon interior angle =108°. From diagram: <span class='mono'>y=180−108=72</span>, <span class='mono'>x=108−45=63</span>, z=108; sum=243°.</div><div class="step"><b>Step 5</b><br>Exterior angles sum to 360°: <span class='mono'>3p+p=360−(75+68+45+30)=142 → p=35.5°</span>.</div><div class="step"><b>Step 6</b><br>Quadrilateral interior sum=360°. At top right interior angle = <span class='mono'>180−110=70°</span>; then <span class='mono'>x=360−60−70−135=95°</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>多边形题先判断是总内角、单个内角还是外角总和，公式不同。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>regular polygon（正多边形） · exterior angle（外角） · interior sum（内角和）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>外角总和永远 <b>360°</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="C3">
+      <div class="qhead"><span>Part C · Question 3</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Complete volume table, surface area, and empty space.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>w=30S cm³</b><br><b>x=π cm²</b><br><b>y=20/3 mm</b><br><b>z=25V/3 mm³</b><br><b>Surface area=500 cm²</b><br><b>Empty space=8716.48 cm³</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Prism: V=base area×height → <span class='mono'>w=S×30=30S</span>.</div><div class="step"><b>Step 2</b><br>Cylinder: <span class='mono'>18π = x×18 → x=π</span>.</div><div class="step"><b>Step 3</b><br>Cone: <span class='mono'>(1/3)U·y = 20U/9</span> according to the table, giving <span class='mono'>y=20/3</span>.</div><div class="step"><b>Step 4</b><br>Pyramid: <span class='mono'>V=(1/3)×V×25 =25V/3</span>.</div><div class="step"><b>Step 5</b><br>Cuboid surface area: <span class='mono'>2(15×10)+2(10×4)+2(15×4)=500 cm²</span>.</div><div class="step"><b>Step 6</b><br>Answer sheet computes one sphere volume as 33.52 cm³ and cuboid volume <span class='mono'>17.5×20×25=8750 cm³</span>, then <span class='mono'>8750−33.52=8716.48 cm³</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>体积表题先从对应固体公式反推未知量。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>prism（棱柱） · cylinder（圆柱） · cone（圆锥） · pyramid（棱锥） · surface area（表面积）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>棱柱/圆柱：底面积×高；锥体：<b>1/3×底面积×高</b>。</div>
+        <div class="mistake"><b>Common Mistake 常见错误：</b><br>别把表面积和体积单位混在一起。</div>
+        <div class="source-note"><b>Source note：</b><br>上传答案纸在“空余空间”部分只减去一个球的体积，得到 8716.48 cm³；本教师版严格沿用该答案纸做法。</div>
+      </div>
+    </article>
+    <article class="card q" id="C4">
+      <div class="qhead"><span>Part C · Question 4</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Speed and acceleration.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>1. Car R</b><br><b>2. 40 km</b><br><b>3. 110 km/h</b><br><b>4. 22.86 m/s²</b><br><b>5. 288 km/h</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Compare speeds: P=20/15=1.33 km/min; Q=25/20=1.25; R=15/10=1.50 → R fastest, so over same t hours it travels furthest.</div><div class="step"><b>Step 2</b><br>Uniform-speed distance: 30 min=0.5 h; <span class='mono'>d=80×0.5=40 km</span>.</div><div class="step"><b>Step 3</b><br>Acceleration for 60s raises speed by <span class='mono'>0.5×60=30 km/h</span>; final speed <span class='mono'>80+30=110 km/h</span>.</div><div class="step"><b>Step 4</b><br>From rest to 80m/s in 3.50s: <span class='mono'>a=80/3.5=22.86 m/s²</span>.</div><div class="step"><b>Step 5</b><br><span class='mono'>80 m/s ×3.6 =288 km/h</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>同时间比较距离，本质上就是比较速度。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>uniform speed（匀速） · acceleration（加速度 / pecutan） · final speed（末速度）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>同时间：<b>速度最大 → 距离最大</b>。</div>
+        
+        
+      </div>
+    </article>
+    <article class="card q" id="C5">
+      <div class="qhead"><span>Part C · Question 5</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Statistics from fruit table, pocket money table, and histogram.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>1 False · 2 True · 3 True</b><br><b>Pocket money: Mode=RM8, Mean=RM6.78, Median=RM7</b><br><b>55 kg group: 35 students</b><br><b>Mode mass=55 kg</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Fruit total =250+180+135+135=700. Mango+durian=270, which is less than 50% of 700 (=350), so False.</div><div class="step"><b>Step 2</b><br>Highest fruit frequency is rambutan 250 → mode is Rambutan → True.</div><div class="step"><b>Step 3</b><br>The answer sheet marks the mangosteen median statement True.</div><div class="step"><b>Step 4</b><br>Pocket-money mode: highest frequency 19 at RM8.</div><div class="step"><b>Step 5</b><br>Mean = <span class='mono'>[5(15)+6(7)+7(6)+8(19)+9(2)+10(1)]/50 =339/50=6.78</span>.</div><div class="step"><b>Step 6</b><br>Median position for 50 data lies around the 25th–26th observations; both fall in RM7 → median RM7.</div><div class="step"><b>Step 7</b><br>Histogram mean equation from answer sheet gives missing frequency x=35; the highest frequency is then at 55kg, so mode=55kg.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>统计题先看题型：mode 看最高频，mean 用加权总和，median 看累计频数。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>mode（众数 / mod） · mean（平均 / min） · median（中位数） · frequency（频数 / kekerapan）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>众数看最高；平均数算总和÷总频数；中位数看中间位置。</div>
+        
+        <div class="source-note"><b>Source note：</b><br>答案纸的 histogram 运算写成“x = 35 kg”，但题目问的是学生人数，因此本页保留其数值 35，并标作 35 students；答案纸随后给 Mode = 55kg。</div>
+      </div>
+    </article>
+    <article class="card q" id="C6">
+      <div class="qhead"><span>Part C · Question 6</span><span class="tag">Teacher Explanation</span></div>
+      <div class="qbody">
+        <div class="prompt">Experimental probability and factors of 36.</div>
+        <div class="ans"><b>Final Answer / 最终答案 / Jawapan:</b><br><b>Table: (10,30) and (2,7)</b><br><b>Certain=1 · Impossible=0</b><br><b>S={1,2,3,4,6,9,12,18,36}</b><br><b>A={3,6,9,12,18,36}, P(A)=2/3</b></div>
+        <div class="steps"><div class="step"><b>Step 1</b><br>Dice experiment: frequency of getting 6 =10; number of trials=30.</div><div class="step"><b>Step 2</b><br>Rain experiment: frequency=2; trials=7.</div><div class="step"><b>Step 3</b><br>Probability of a certain event =1; impossible event =0.</div><div class="step"><b>Step 4</b><br>List all positive factors of 36: 1,2,3,4,6,9,12,18,36.</div><div class="step"><b>Step 5</b><br>Multiples of 3 among them: 3,6,9,12,18,36 → 6 outcomes out of 9.</div><div class="step"><b>Step 6</b><br><span class='mono'>P(A)=6/9=2/3</span>.</div></div>
+        <div class="why"><b>Why 为什么 / Mengapa：</b><br>实验题中的 frequency 是事件发生次数，trials 是总尝试次数。</div>
+        <div class="keys"><b>Keywords 关键词 / Kata Kunci：</b><br>frequency（发生次数） · trials（试验次数） · sample space（样本空间）</div>
+        <div class="trick"><b>口诀 / Shortcut：</b><br>确定事件=1；不可能事件=0。</div>
+        
+        
+      </div>
+    </article></div>
+</section></div></main>
+<script>
+function go(id){document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'})}
+function toggleAll(open){document.querySelectorAll('.qbody').forEach(x=>x.style.display=open?'block':'none')}
+</script></body></html>
